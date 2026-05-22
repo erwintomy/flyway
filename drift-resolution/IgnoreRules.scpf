@@ -1,0 +1,11 @@
+{
+  "filters": {
+    "table": [
+      "\!^TOMS.APP_ROLE$",
+      "\!^TOMS.CATEGORY$"
+    ],
+    "synonym": [
+      "\!^TOMS.FLYWAY_SNAPSHOT_HISTORY$"
+    ]
+  }
+}
